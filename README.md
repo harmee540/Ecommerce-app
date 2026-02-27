@@ -29,6 +29,3 @@ Some of the features of this application include:
 - MongoDB
 - Stripe API
 
-## Credits
-
-This project was developed by [Usmael Abdurhaman]. If you have any questions or feedback, please contact me at [uabdureman@gmail.com].
